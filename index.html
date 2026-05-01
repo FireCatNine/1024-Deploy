@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1024</title>
+    <script type="module" src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="assets/favicon/tiles.svg" type="image/x-icon">
+</head>
+<body>
+    <main class="wrap">
+        <div id="game"></div>
+
+        <aside class="sidebar">
+            <div class="controls">
+                <label for="sizeRange">Größe: <span id="sizeLabel">4×4</span></label>
+                <input id="sizeRange" type="range" min="4" max="10" value="4">
+                <button id="restart">Neues Spiel</button>
+            </div>
+            <div class="theme-selector">
+                <button id="theme-normal" class="theme-btn" title="Normal">⬤</button>
+                <button id="theme-glowy" class="theme-btn" title="Glowy">✨</button>
+                <button id="theme-light" class="theme-btn" title="Hell">☀️</button>
+                <button id="theme-dark" class="theme-btn" title="Rainbow">🌈</button>
+            </div>
+        </aside>
+
+        <div id="overlay" class="overlay hidden">
+            <div class="overlay-card">
+                <h2 id="overlay-title">Game Over</h2>
+                <button id="overlay-restart">Nochmal versuchen</button>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
